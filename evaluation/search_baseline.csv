@@ -1,0 +1,31 @@
+﻿city,kind,query,expected_id,top_result,retrieved_ids,rank,hit1,hit5,rr5
+Barcelona,direct,Which basilica has branching columns?,BCN-001,Sagrada Família,BCN-001 BCN-009 BCN-019 BCN-018 BCN-015,1,1,1,1.0
+Barcelona,paraphrase,Where can I see a church interior resembling a forest designed by Gaudi?,BCN-001,Gaudi House Museum,BCN-038 BCN-037 BCN-014 BCN-001 BCN-002,4,0,1,0.25
+Barcelona,direct,Where can I see Picasso's interpretations of Las Meninas?,BCN-013,Picasso Museum,BCN-013 BCN-042 BCN-029 BCN-031 BCN-030,1,1,1,1.0
+Barcelona,paraphrase,Which collection shows Pablo's early art and his take on Velazquez?,BCN-013,Picasso Museum,BCN-013 BCN-030 BCN-036 BCN-029 BCN-042,1,1,1,1.0
+Barcelona,direct,Which park has the dragon staircase?,BCN-037,Park Güell,BCN-037 BCN-034 BCN-033 BCN-040 BCN-015,1,1,1,1.0
+Barcelona,paraphrase,Where can I walk past a mosaic dragon and enjoy the view from a terrace?,BCN-037,Park Güell,BCN-037 BCN-034 BCN-010 BCN-027 BCN-007,1,1,1,1.0
+Paris,direct,Where is the Mona Lisa?,PAR-007,Musée du Louvre,PAR-007 PAR-017 PAR-030 PAR-010 PAR-046,1,1,1,1.0
+Paris,paraphrase,Which former royal palace displays Leonardo's famous portrait?,PAR-007,Musée du Louvre,PAR-007 PAR-047 PAR-044 PAR-048 PAR-010,1,1,1,1.0
+Paris,direct,Where are Monet's Water Lilies displayed?,PAR-008,L'Orangerie,PAR-008 PAR-031 PAR-049 PAR-039 PAR-046,1,1,1,1.0
+Paris,paraphrase,Which gallery has oval rooms devoted to paintings of a lily pond?,PAR-008,L'Orangerie,PAR-008 PAR-045 PAR-010 PAR-009 PAR-029,1,1,1,1.0
+Paris,direct,Which museum has Impressionist paintings in a railway station?,PAR-016,Musée d'Orsay,PAR-016 PAR-047 PAR-046 PAR-010 PAR-029,1,1,1,1.0
+Paris,paraphrase,Where can I see French art inside an old train terminal?,PAR-016,Musée d'Orsay,PAR-016 PAR-048 PAR-010 PAR-015 PAR-035,1,1,1,1.0
+Rome,direct,Which amphitheatre hosted gladiatorial shows?,ROM-001,Colosseum,ROM-001 ROM-049 ROM-014 ROM-009 ROM-029,1,1,1,1.0
+Rome,paraphrase,Where did crowds watch gladiators fight in ancient times?,ROM-001,Colosseum,ROM-001 ROM-014 ROM-005 ROM-021 ROM-041,1,1,1,1.0
+Rome,direct,Which temple has a circular opening in its dome?,ROM-019,The Pantheon,ROM-019 ROM-007 ROM-026 ROM-021 ROM-004,1,1,1,1.0
+Rome,paraphrase,Where can I look up and see daylight through an oculus?,ROM-019,Via Veneto,ROM-032 ROM-019 ROM-014 ROM-048 ROM-049,2,0,1,0.5
+Rome,direct,Which fountain features Oceanus?,ROM-031,Trevi Fountain,ROM-031 ROM-046 ROM-037 ROM-034 ROM-029,1,1,1,1.0
+Rome,paraphrase,Where do visitors throw coins into the water for luck?,ROM-031,Trevi Fountain,ROM-031 ROM-037 ROM-034 ROM-046 ROM-029,1,1,1,1.0
+London,direct,Where are the Crown Jewels kept?,LON-027,The Jewel Tower,LON-002 LON-027 LON-003 LON-050 LON-018,2,0,1,0.5
+London,paraphrase,Which fortress holds the royal regalia?,LON-027,Tower of London,LON-027 LON-003 LON-004 LON-018 LON-002,1,1,1,1.0
+London,direct,Where can I see dinosaur skeletons?,LON-037,Natural History Museum,LON-037 LON-017 LON-023 LON-005 LON-044,1,1,1,1.0
+London,paraphrase,Which museum should I visit with a child who loves fossils and prehistoric animals?,LON-037,Natural History Museum,LON-037 LON-038 LON-033 LON-009 LON-022,1,1,1,1.0
+London,direct,Which park beside Buckingham Palace has a colour in its name?,LON-008,Green Park,LON-008 LON-003 LON-046 LON-049 LON-041,1,1,1,1.0
+London,paraphrase,Which royal park named for the colour of grass has tree-lined paths by the palace?,LON-008,Green Park,LON-008 LON-046 LON-041 LON-010 LON-004,1,1,1,1.0
+Amsterdam,direct,Where did Anne Frank hide?,AMS-015,Anne Frank House,AMS-015 AMS-013 AMS-012 AMS-038 AMS-028,1,1,1,1.0
+Amsterdam,paraphrase,Where can I visit the secret annex used by a Jewish diarist's family?,AMS-015,Anne Frank House,AMS-015 AMS-011 AMS-006 AMS-003 AMS-012,1,1,1,1.0
+Amsterdam,direct,Where can I see Rembrandt's Night Watch?,AMS-028,Rijksmuseum,AMS-028 AMS-024 AMS-013 AMS-036 AMS-043,1,1,1,1.0
+Amsterdam,paraphrase,Which Dutch art museum houses the painting The Night Watch?,AMS-028,Rijksmuseum,AMS-028 AMS-030 AMS-013 AMS-031 AMS-029,1,1,1,1.0
+Amsterdam,direct,Where can I learn about microbes?,AMS-047,Micropia,AMS-047 AMS-040 AMS-041 AMS-011 AMS-042,1,1,1,1.0
+Amsterdam,paraphrase,Which interactive museum focuses on life too small to see with the naked eye?,AMS-047,Micropia,AMS-047 AMS-032 AMS-030 AMS-028 AMS-043,1,1,1,1.0
